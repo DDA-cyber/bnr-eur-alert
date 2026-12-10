@@ -1,5 +1,5 @@
 {
-    "last_rate": 5.3494,
+    "last_rate": 5.3497,
     "history": [
         {
             "timestamp": "2026-08-09 11:00:44 UTC",
@@ -2400,6 +2400,12 @@
             "currency": "EUR",
             "target": "RON",
             "rate": 5.3494
+        },
+        {
+            "timestamp": "2026-12-10 13:16:25 UTC",
+            "currency": "EUR",
+            "target": "RON",
+            "rate": 5.3497
         }
     ]
 }
