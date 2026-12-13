@@ -2424,6 +2424,12 @@
             "currency": "EUR",
             "target": "RON",
             "rate": 5.3496
+        },
+        {
+            "timestamp": "2026-12-13 11:55:24 UTC",
+            "currency": "EUR",
+            "target": "RON",
+            "rate": 5.3496
         }
     ]
 }
